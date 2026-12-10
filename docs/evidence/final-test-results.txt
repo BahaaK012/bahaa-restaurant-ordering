@@ -1,0 +1,40 @@
+========================================================================
+RESTAURANT ORDERING SYSTEM - JUNIT 5 VERIFICATION EVIDENCE
+Date: 2026-12-10
+Student ID: 230303921
+Java Version: Java 17 | Build Tool: Maven (JUnit Jupiter 5.10.2)
+========================================================================
+
+[INFO] Running com.restaurant.MenuItemAndPaymentTest
+  [PASS] factoryCreatesFoodWithSpicyFlagAndBasePrice()
+  [PASS] factoryCreatesLargeAndRegularDrinksWithCorrectPricing()
+  [PASS] factoryCreatesDessertWithNutAllergenInfo()
+  [PASS] factoryRejectsNullMenuItemType()
+  [PASS] invalidMenuItemFieldsThrowInvalidMenuItemException()
+  [PASS] customerCreationValidatesFieldsAndTrimsValues()
+  [PASS] invalidCustomerFieldsThrowInvalidCustomerException()
+  [PASS] cashPaymentCalculatesExactAndSurplusChange()
+  [PASS] cashPaymentRejectsNonPositiveOrInsufficientTender()
+  [PASS] creditCardPaymentMasksNumberAndProcessesAmount()
+  [PASS] paymentValidatesIdStrategyAmountAndTimestamp()
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+
+[INFO] Running com.restaurant.OrderAndServiceTest
+  [PASS] menuAddsRetrievesFiltersAndRemovesItems()
+  [PASS] menuRejectsNullDuplicateAndUnknownItems()
+  [PASS] orderCalculatesSubtotalTaxAndTotalAccurately()
+  [PASS] orderRemovesSpecificItemAndRecalculatesTotal()
+  [PASS] orderRejectsInvalidConstructorArguments()
+  [PASS] orderThrowsWhenAccessingPaymentBeforeCheckout()
+  [PASS] fullOrderLifecycleWithCashCheckoutUpdatesRevenue()
+  [PASS] paidOrderBlocksFurtherModificationsCancellationOrRepayment()
+  [PASS] cancelledOrderBlocksModificationsAndExcludesFromRevenue()
+  [PASS] emptyOrderCannotBeCheckedOut()
+  [PASS] serviceAggregatesRevenueAcrossMultiplePaidAndOpenOrders()
+  [PASS] serviceRejectsDuplicateRegistrationsAndUnknownLookups()
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0
+
+------------------------------------------------------------------------
+SUMMARY: Total Tests Run: 23 | Passed: 23 | Failures: 0 | Errors: 0
+STATUS: BUILD SUCCESS
+========================================================================
